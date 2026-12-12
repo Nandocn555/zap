@@ -8,7 +8,7 @@
 
 <br>
 
-<img src="assets/zap_logo.jpg" width="500" alt="ZAP Logo">
+<img src="assets/zeta.png" width="500" alt="ZAP Logo">
 
 <br><br>
 
