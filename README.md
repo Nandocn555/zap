@@ -265,7 +265,7 @@ Whether you want to follow the project, share an idea or participate in future t
 
 <br>
 
-<img src="assets/zap-logo.png" width="65" alt="ZAP">
+<img src="assets/zeta.png" width="200" alt="ZAP">
 
 <br><br>
 
