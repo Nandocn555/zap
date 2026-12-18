@@ -63,7 +63,7 @@ A flexible space for your ideas, information and projects.
 
 <!-- IMAGE: Show the workspace, sidebar and page editor. -->
 <div align="center">
-  <img src="assets/screenshots/zap-workspace.png" width="100%" alt="ZAP Workspace">
+  <img src="assets/screenshots/zap_workspace.png" width="100%" alt="ZAP Workspace">
   <sub>YOUR SPACE. YOUR STRUCTURE.</sub>
 </div>
 
