@@ -123,7 +123,7 @@ ZAP aims to provide a useful, flexible and accessible productivity environment w
 ZAP is available for Windows.
 
 <p align="center">
-  <a href="YOUR_GITHUB_RELEASE_URL">
+  <a href="https://github.com/Nandocn555/zap/releases/tag/v1.1.0">
     <strong>DOWNLOAD ZAP v1.1.0</strong>
   </a>
 </p>
